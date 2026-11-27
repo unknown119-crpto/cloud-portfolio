@@ -3,21 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Portfolio of Majid Ali Halepoto — BS Information Technology Student at University of Sindh, Jamshoro. Web Development & Software Projects." />
-  <title>Majid Ali Halepoto | IT Student & Web Developer</title>
+  <meta name="description" content="Professional IT Portfolio of Majid Ali Halepoto — BS Information Technology Student at University of Sindh, Jamshoro." />
+  <title>Majid Ali Halepoto | BS IT Student &amp; Web Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Accessible Skip Link -->
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- Header & Navigation -->
+  <!-- Section 14 (Part A): Navigation -->
   <header class="site-header" id="top">
     <div class="container nav-container">
-      <a href="#top" class="brand-logo" aria-label="Majid Ali Halepoto Home">
+      <a href="#hero" class="brand-logo" aria-label="Majid Ali Halepoto Home">
         <span class="logo-bracket">&lt;</span>Majid<span class="logo-accent">.IT</span><span class="logo-bracket">/&gt;</span>
       </a>
 
@@ -32,10 +31,10 @@
           <li><a href="#about" class="nav-link">About</a></li>
           <li><a href="#education" class="nav-link">Education</a></li>
           <li><a href="#skills" class="nav-link">Skills</a></li>
-          <li><a href="#experience" class="nav-link">Experience</a></li>
           <li><a href="#projects" class="nav-link">Projects</a></li>
           <li><a href="#case-study" class="nav-link">Case Study</a></li>
-          <li><a href="#training" class="nav-link">Training</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#resume-github" class="nav-link">CV &amp; GitHub</a></li>
           <li><a href="#contact" class="nav-link">Contact</a></li>
         </ul>
       </nav>
@@ -43,101 +42,88 @@
   </header>
 
   <main id="main-content">
-    <!-- Hero Section -->
-    <section class="hero-section" aria-labelledby="hero-heading">
+    <!-- Section 01: Home / Hero -->
+    <section id="hero" class="hero-section" aria-labelledby="hero-heading">
       <div class="container hero-grid">
         <div class="hero-content reveal">
           <div class="status-badge">
             <span class="status-dot"></span>
             BS Information Technology • 3rd Year / 6th Semester
           </div>
-          <h1 id="hero-heading" class="hero-title">
-            Majid Ali Halepoto
-          </h1>
+          <h1 id="hero-heading" class="hero-title">Majid Ali Halepoto</h1>
+          <p class="hero-headline">IT Undergraduate &amp; Aspiring Web / Full-Stack Developer</p>
           <p class="hero-subtitle">
-            Information Technology Undergraduate at <strong>University of Sindh, Jamshoro</strong> focused on full-stack web applications, Python backend development, and cloud deployment fundamentals.
+            Student at <strong>University of Sindh, Jamshoro</strong> building practical web applications with Python, Flask, SQLite, HTML, CSS, and JavaScript, while learning cloud deployment workflows.
           </p>
           <p class="hero-meta">
-            <span>📍 Hyderabad, Sindh, Pakistan</span>
+            <span>Hyderabad, Sindh, Pakistan</span>
             <span class="meta-divider">•</span>
-            <span>🎓 Cloud Computing Portfolio Submission</span>
+            <span>Cloud Computing Portfolio</span>
           </p>
           <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">Explore Projects</a>
-            <a href="./Majid_Ali_Halepoto_CV.pdf" download="Majid_Ali_Halepoto_CV.pdf" class="btn btn-outline">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="7 10 12 15 17 10"></polyline>
-                <line x1="12" y1="15" x2="12" y2="3"></line>
-              </svg>
-              Download CV
-            </a>
-            <a href="https://github.com/unknown119-crpto" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-              GitHub Profile ↗
-            </a>
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="./Majid_Ali_Halepoto_CV.pdf" download="Majid_Ali_Halepoto_CV.pdf" class="btn btn-outline">Download CV</a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
           </div>
         </div>
 
-        <aside class="hero-terminal reveal" aria-label="Developer Profile Summary">
-          <div class="terminal-header">
-            <span class="dot red"></span>
-            <span class="dot yellow"></span>
-            <span class="dot green"></span>
-            <span class="terminal-title">student_profile.json</span>
+        <aside class="hero-profile-card reveal" aria-label="Student Profile Card">
+          <div class="avatar-box" aria-hidden="true">
+            <span class="avatar-initials">MAH</span>
           </div>
-          <pre class="terminal-body"><code>{
-  <span class="key">"name"</span>: <span class="string">"Majid Ali Halepoto"</span>,
-  <span class="key">"location"</span>: <span class="string">"Hyderabad, Sindh, Pakistan"</span>,
-  <span class="key">"university"</span>: <span class="string">"University of Sindh, Jamshoro"</span>,
-  <span class="key">"program"</span>: <span class="string">"BS Information Technology"</span>,
-  <span class="key">"semester"</span>: <span class="string">"6th Semester (3rd Year)"</span>,
-  <span class="key">"primary_stack"</span>: [
-    <span class="string">"Python"</span>, <span class="string">"Flask"</span>, <span class="string">"SQLite"</span>,
-    <span class="string">"HTML5"</span>, <span class="string">"CSS3"</span>, <span class="string">"JavaScript"</span>
-  ],
-  <span class="key">"github"</span>: <span class="string">"github.com/unknown119-crpto"</span>
-}</code></pre>
+          <div class="profile-summary">
+            <h2 class="profile-name">Majid Ali Halepoto</h2>
+            <p class="profile-role">BS IT (6th Semester) • University of Sindh</p>
+            <ul class="profile-facts">
+              <li><strong>Location:</strong> Hyderabad, Sindh, Pakistan</li>
+              <li><strong>Email:</strong> amajidhp2@gmail.com</li>
+              <li><strong>GitHub:</strong> @unknown119-crpto</li>
+            </ul>
+          </div>
         </aside>
       </div>
     </section>
 
-    <!-- Section 1 & 2: About Me & Career Objective -->
+    <!-- Section 02: About Me -->
     <section id="about" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">01 // Profile</span>
-          <h2 class="section-title">About Me &amp; Career Objective</h2>
+          <span class="section-tag">02 // About Me</span>
+          <h2 class="section-title">About Me</h2>
         </div>
 
-        <div class="two-col-grid">
-          <article class="card reveal">
-            <h3 class="card-title">About Me</h3>
-            <p class="card-text">
-              I am an Information Technology undergraduate currently in my 3rd Year (6th Semester) at the University of Sindh, Jamshoro. Based in Hyderabad, Sindh, I focus on building functional web applications using Python, Flask, SQLite, and core front-end technologies.
-            </p>
-            <p class="card-text">
-              Alongside my university coursework, I completed a two-month web development internship at Technify in Hyderabad, where I gained hands-on experience working on client-facing salon websites. In my development workflow, I combine foundational programming principles with modern AI-assisted coding tools—carefully reviewing, debugging, and testing generated code to ensure reliability and clean structure.
-            </p>
-          </article>
-
-          <article class="card highlight-border reveal">
-            <h3 class="card-title">Career Objective</h3>
-            <p class="card-text">
-              To obtain an entry-level software or web development role where I can apply my practical knowledge of Python, Flask, database management, and responsive front-end design to build dependable, user-focused web solutions.
-            </p>
-            <p class="card-text">
-              I am committed to continuous learning in software engineering, cloud deployment workflows, and collaborative version control while contributing effectively to real-world development teams.
-            </p>
-          </article>
-        </div>
+        <article class="card reveal">
+          <p class="card-text">
+            I am an Information Technology student in my 3rd Year (6th Semester) at the University of Sindh, Jamshoro, living in Hyderabad, Sindh, Pakistan. My primary interest is developing clean, practical web applications using Python, Flask, SQLite, and responsive front-end technologies, alongside exploring 3D graphics in Three.js and cloud-hosted deployments.
+          </p>
+          <p class="card-text">
+            During my two-month internship at Technify in Hyderabad (June 2026 – July 2026), I worked on two salon website projects and practised front-end and full-stack web development. I use AI-assisted coding tools as part of my learning and development workflow, and I carefully review, debug, and test generated code to ensure accuracy and maintainability.
+          </p>
+        </article>
       </div>
     </section>
 
-    <!-- Section 3: Education -->
-    <section id="education" class="section section-alt">
+    <!-- Section 03: Career Objective -->
+    <section id="objective" class="section section-alt">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">02 // Academic Background</span>
+          <span class="section-tag">03 // Career Objective</span>
+          <h2 class="section-title">Career Objective</h2>
+        </div>
+
+        <article class="card highlight-border reveal">
+          <p class="card-text">
+            To build a strong foundation as a junior web and software developer by applying Python, Flask, SQLite, and responsive front-end development skills to real-world projects while expanding practical knowledge of cloud deployment, version control, and reliable software engineering practices.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 04: Education -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 // Education</span>
           <h2 class="section-title">Education</h2>
         </div>
 
@@ -146,12 +132,12 @@
             <div class="timeline-marker"></div>
             <div class="card">
               <div class="card-top-row">
-                <h3 class="card-title">Bachelor of Science in Information Technology (BS IT)</h3>
-                <span class="badge badge-cyan">In Progress • 3rd Year / 6th Semester</span>
+                <h3 class="card-title">BS Information Technology</h3>
+                <span class="badge badge-cyan">3rd Year / 6th Semester</span>
               </div>
               <p class="institution">University of Sindh, Jamshoro</p>
               <p class="card-text">
-                Pursuing undergraduate studies in Information Technology with coursework covering programming fundamentals, data structures, database systems, web engineering, networking, and cloud computing concepts.
+                Currently enrolled in BS Information Technology, covering programming, databases, web development, and cloud computing fundamentals.
               </p>
             </div>
           </article>
@@ -165,9 +151,9 @@
               </div>
               <p class="institution">Government Degree College Matli</p>
               <ul class="detail-list">
-                <li><strong>Qualification Type:</strong> Two-Year Associate Degree Program</li>
-                <li><strong>Division:</strong> Second Class</li>
-                <li><strong>Marks Obtained:</strong> 573 / 1000</li>
+                <li><strong>Degree Level:</strong> Associate Degree in Arts (A.D. Arts)</li>
+                <li><strong>Result / Division:</strong> Second Class</li>
+                <li><strong>Marks:</strong> 573 / 1000</li>
               </ul>
             </div>
           </article>
@@ -175,115 +161,78 @@
       </div>
     </section>
 
-    <!-- Section 4: Technical Skills -->
-    <section id="skills" class="section">
+    <!-- Section 05: Technical Skills -->
+    <section id="skills" class="section section-alt">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">03 // Capabilities</span>
+          <span class="section-tag">05 // Technical Skills</span>
           <h2 class="section-title">Technical Skills</h2>
           <p class="section-subtitle">
-            Technologies and tools I have worked with through academic coursework, personal projects, and internship practice.
+            Skills gained through coursework, hands-on practice, and internship work—presented honestly at student/learner level.
           </p>
         </div>
 
         <div class="skills-grid">
-          <div class="card skill-group reveal">
-            <h3 class="skill-group-title">Front-End Web Development</h3>
+          <div class="card reveal">
+            <h3 class="skill-group-title">Web &amp; Front-End</h3>
             <div class="skill-tags">
-              <span class="skill-pill">HTML5</span>
-              <span class="skill-pill">CSS3</span>
-              <span class="skill-pill">JavaScript (ES6+)</span>
+              <span class="skill-pill">HTML</span>
+              <span class="skill-pill">CSS</span>
+              <span class="skill-pill">JavaScript</span>
               <span class="skill-pill">Responsive Web Design</span>
               <span class="skill-pill">Basic Three.js</span>
+              <span class="skill-pill">WordPress</span>
             </div>
           </div>
 
-          <div class="card skill-group reveal">
-            <h3 class="skill-group-title">Programming Languages</h3>
+          <div class="card reveal">
+            <h3 class="skill-group-title">Programming, Back-End &amp; Database</h3>
             <div class="skill-tags">
               <span class="skill-pill">Python</span>
+              <span class="skill-pill">Flask</span>
+              <span class="skill-pill">SQLite</span>
               <span class="skill-pill">Java</span>
               <span class="skill-pill">C++</span>
             </div>
           </div>
 
-          <div class="card skill-group reveal">
-            <h3 class="skill-group-title">Back-End, Database &amp; CMS</h3>
+          <div class="card reveal">
+            <h3 class="skill-group-title">Tools, OS &amp; Cloud Workflow</h3>
             <div class="skill-tags">
-              <span class="skill-pill">Flask</span>
-              <span class="skill-pill">SQLite</span>
-              <span class="skill-pill">WordPress</span>
-            </div>
-          </div>
-
-          <div class="card skill-group reveal">
-            <h3 class="skill-group-title">Tools &amp; Development Workflow</h3>
-            <div class="skill-tags">
-              <span class="skill-pill">Git</span>
-              <span class="skill-pill">GitHub</span>
+              <span class="skill-pill">Git and GitHub</span>
               <span class="skill-pill">Visual Studio Code</span>
-              <span class="skill-pill">AI-Assisted Code Review &amp; Testing</span>
+              <span class="skill-pill">Windows</span>
+              <span class="skill-pill">Git-Based Cloud Hosting (Vercel)</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Section 5: Internship Experience -->
-    <section id="experience" class="section section-alt">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-tag">04 // Work Experience</span>
-          <h2 class="section-title">Internship Experience</h2>
-        </div>
-
-        <article class="card experience-card reveal">
-          <div class="card-top-row">
-            <div>
-              <h3 class="card-title">Web Development Intern</h3>
-              <p class="institution">Technify — Hyderabad, Sindh</p>
-            </div>
-            <span class="badge badge-cyan">June 2026 – July 2026 (2 Months)</span>
-          </div>
-
-          <ul class="bullet-list">
-            <li>Completed a two-month web development internship contributing to two client-oriented salon website projects.</li>
-            <li>Practised front-end layout implementation and full-stack web development workflows in a team environment.</li>
-            <li>Utilized AI-assisted coding tools to accelerate initial component drafting, while manually reviewing, debugging, and testing generated code for layout accuracy and functionality.</li>
-            <li>Collaborated on responsive page structuring and usability improvements across desktop and mobile screen sizes.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <!-- Section 6: Projects -->
+    <!-- Section 06: Projects Portfolio -->
     <section id="projects" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">05 // Portfolio Work</span>
-          <h2 class="section-title">Projects</h2>
-          <p class="section-subtitle">
-            Academic, personal, and internship web development projects.
-          </p>
+          <span class="section-tag">06 // Projects Portfolio</span>
+          <h2 class="section-title">Projects Portfolio</h2>
         </div>
 
         <div class="projects-grid">
-          <!-- Project 1: Smart NutriScan -->
+          <!-- Project 1 -->
           <article class="card project-card featured-project reveal">
             <div class="project-header">
-              <span class="badge badge-cyan">Featured Project</span>
-              <a href="https://github.com/unknown119-crpto/Smart-NutriScan" target="_blank" rel="noopener noreferrer" class="project-ext-link" aria-label="Smart NutriScan GitHub Repository">
-                GitHub ↗
-              </a>
+              <span class="badge badge-cyan">Main Project</span>
+              <a href="https://github.com/unknown119-crpto/Smart-NutriScan" target="_blank" rel="noopener noreferrer" class="project-ext-link">GitHub ↗</a>
             </div>
             <h3 class="card-title">Smart NutriScan</h3>
             <p class="card-text">
-              A full-stack nutrition tracking and health calculation web application built with Python, Flask, and SQLite. Enables users to register accounts, analyze daily food nutrition, review meal history, and calculate BMI and TDEE metrics through a responsive interface.
+              <strong>Problem &amp; Solution:</strong> Provides a centralized web interface for user registration/login, dashboard overview, nutrition analysis, food history tracking, and BMI and TDEE calculations in a responsive layout.
             </p>
             <ul class="mini-feature-list">
-              <li>User Authentication (Register &amp; Login)</li>
-              <li>Interactive Dashboard &amp; Food History</li>
-              <li>Nutrition Analyzer, BMI &amp; TDEE Calculators</li>
+              <li>User registration and login</li>
+              <li>Dashboard &amp; food history</li>
+              <li>Nutrition analyzer, BMI &amp; TDEE calculators</li>
+              <li>Responsive interface</li>
             </ul>
             <div class="tech-stack">
               <span>Python</span>
@@ -294,25 +243,20 @@
               <span>JavaScript</span>
             </div>
             <div class="project-footer">
-              <a href="#case-study" class="btn btn-primary btn-sm">Read Case Study</a>
-              <a href="https://github.com/unknown119-crpto/Smart-NutriScan" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Source Code</a>
+              <a href="#case-study" class="btn btn-primary btn-sm">Case Study</a>
+              <a href="https://github.com/unknown119-crpto/Smart-NutriScan" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Repository ↗</a>
             </div>
           </article>
 
-          <!-- Project 2: DUSKLINE: Shadow War -->
+          <!-- Project 2 -->
           <article class="card project-card reveal">
             <div class="project-header">
               <span class="badge badge-amber">In Progress</span>
             </div>
             <h3 class="card-title">DUSKLINE: Shadow War</h3>
             <p class="card-text">
-              A browser-based 3D first-person shooter (FPS) game currently in active development. Built to explore 3D environment rendering, weapon mechanics, player movement controls, and basic AI bot behavior in the browser.
+              <strong>Status — In Progress:</strong> A 3D shooter game project currently under development, exploring FPS gameplay, environments, weapons, and AI bots. No public demo or completed release is available yet.
             </p>
-            <ul class="mini-feature-list">
-              <li>3D Scene &amp; Environment Prototyping</li>
-              <li>First-Person Camera &amp; Weapon Mechanics</li>
-              <li>Basic Enemy AI Bot Exploration</li>
-            </ul>
             <div class="tech-stack">
               <span>HTML</span>
               <span>CSS</span>
@@ -320,24 +264,19 @@
               <span>Three.js</span>
             </div>
             <div class="project-footer">
-              <span class="status-note">Active Development — Local Prototype</span>
+              <span class="status-note">Status: In Progress (Local Development)</span>
             </div>
           </article>
 
-          <!-- Project 3: Salon Website Development -->
+          <!-- Project 3 -->
           <article class="card project-card reveal">
             <div class="project-header">
-              <span class="badge badge-neutral">Internship Practice</span>
+              <span class="badge badge-neutral">Internship Project</span>
             </div>
             <h3 class="card-title">Salon Website Development</h3>
             <p class="card-text">
-              Contributed to two salon website projects during my internship at Technify, Hyderabad (June 2026 – July 2026). Focused on responsive page structure, service showcase sections, and front-end styling.
+              <strong>Practical Experience:</strong> Contributed to two salon website projects during my two-month internship at Technify, Hyderabad (June 2026 – July 2026), practising front-end and full-stack web development.
             </p>
-            <ul class="mini-feature-list">
-              <li>Responsive Service &amp; Booking Layout Sections</li>
-              <li>Cross-Device Styling &amp; UI Refinement</li>
-              <li>Code Review &amp; Testing of Assisted Components</li>
-            </ul>
             <div class="tech-stack">
               <span>HTML</span>
               <span>CSS</span>
@@ -345,84 +284,73 @@
               <span>Web Development</span>
             </div>
             <div class="project-footer">
-              <span class="status-note">Client Internship Work — Technify</span>
+              <span class="status-note">Technify Internship (June – July 2026)</span>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Section 7: Detailed Project Case Study -->
+    <!-- Section 07: Project Case Studies -->
     <section id="case-study" class="section section-alt">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">06 // Deep Dive</span>
-          <h2 class="section-title">Project Case Study: Smart NutriScan</h2>
-          <p class="section-subtitle">
-            Architectural breakdown, development workflow, and lessons learned from building a full-stack Flask nutrition tracker.
-          </p>
+          <span class="section-tag">07 // Project Case Study</span>
+          <h2 class="section-title">Featured Case Study: Smart NutriScan</h2>
         </div>
 
         <div class="case-study-wrapper card reveal">
           <div class="case-study-banner">
             <div>
-              <h3>Smart NutriScan — Personal Nutrition &amp; Calorie Tracking Web App</h3>
-              <p>Repository: <a href="https://github.com/unknown119-crpto/Smart-NutriScan" target="_blank" rel="noopener noreferrer">github.com/unknown119-crpto/Smart-NutriScan ↗</a></p>
+              <h3>Smart NutriScan — Nutrition Analyzer &amp; Health Tracker</h3>
+              <p>GitHub: <a href="https://github.com/unknown119-crpto/Smart-NutriScan" target="_blank" rel="noopener noreferrer">https://github.com/unknown119-crpto/Smart-NutriScan ↗</a></p>
             </div>
-            <a href="https://github.com/unknown119-crpto/Smart-NutriScan" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">View on GitHub</a>
+            <a href="https://github.com/unknown119-crpto/Smart-NutriScan" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">View Source</a>
           </div>
 
           <div class="case-study-grid">
             <div class="case-block">
-              <h4>1. Project Overview</h4>
+              <h4>Project Overview &amp; My Role</h4>
               <p>
-                Smart NutriScan is a lightweight, full-stack web application designed to help users monitor daily nutritional intake and understand their baseline energy requirements. Built with Python and Flask on the back end and SQLite for relational storage, the application brings calorie calculation and food logging together in one accessible browser interface.
+                Smart NutriScan is a web application built with Python, Flask, and SQLite featuring user registration and login, a personal dashboard, a nutrition analyzer, food history, BMI and TDEE calculators, and a responsive interface. As the student developer, I structured the application flow, integrated the features, and tested the interface.
               </p>
             </div>
 
             <div class="case-block">
-              <h4>2. Problem Being Addressed</h4>
+              <h4>Problem Being Addressed</h4>
               <p>
-                Many individuals struggle to track their daily calorie intake or calculate personalized metrics such as Body Mass Index (BMI) and Total Daily Energy Expenditure (TDEE) without relying on heavy mobile apps or scattered spreadsheets. Smart NutriScan addresses this by offering a straightforward, centralized web dashboard where users can calculate targets and log food items in seconds.
+                Students and everyday users often lack a simple, unified web tool to log meals, check food nutrition details, and calculate BMI and TDEE values in one responsive place. Smart NutriScan organizes these features into a single web app.
               </p>
             </div>
 
             <div class="case-block">
-              <h4>3. Main Features</h4>
-              <ul class="bullet-list">
-                <li><strong>User Registration &amp; Login:</strong> Account creation and session-based authentication so each user maintains private records.</li>
-                <li><strong>Personal Dashboard:</strong> Centralized overview displaying user health metrics and recent nutritional summaries.</li>
-                <li><strong>Nutrition Analyzer:</strong> Allows users to input food items and inspect macronutrient and calorie breakdowns.</li>
-                <li><strong>Food History:</strong> Persistent SQLite logging of previously analyzed meals for ongoing tracking.</li>
-                <li><strong>BMI &amp; TDEE Calculators:</strong> Built-in calculators estimating Body Mass Index and daily calorie needs based on user inputs.</li>
-                <li><strong>Responsive Interface:</strong> Clean layout adaptable to both desktop browsers and mobile viewports.</li>
-              </ul>
-            </div>
-
-            <div class="case-block">
-              <h4>4. Technologies Used</h4>
-              <ul class="bullet-list">
-                <li><strong>Back End:</strong> Python, Flask (routing, request handling, template rendering, session management)</li>
-                <li><strong>Database:</strong> SQLite (lightweight relational database for user credentials and food history records)</li>
-                <li><strong>Front End:</strong> HTML5, CSS3, JavaScript (interactive calculators, form validation, responsive UI)</li>
-                <li><strong>Version Control:</strong> Git and GitHub</li>
-              </ul>
-            </div>
-
-            <div class="case-block">
-              <h4>5. Development Process &amp; Transparency</h4>
+              <h4>Main Features &amp; Technologies Used</h4>
               <p>
-                Development began by defining the SQLite schema for users and food logs, followed by setting up Flask routes for authentication, calculators, and dashboard views. During implementation, I used AI-assisted coding tools to help scaffold boilerplate routes, HTML templates, and calculation logic. I personally reviewed every generated module, fixed routing and database integration bugs, and tested all forms and edge cases locally to verify accurate outputs.
+                <strong>Features:</strong> User registration and login, dashboard, nutrition analyzer, food history, BMI calculator, TDEE calculator, and responsive interface.
+              </p>
+              <p>
+                <strong>Technologies:</strong> Python, Flask, SQLite, HTML, CSS, and JavaScript.
               </p>
             </div>
 
             <div class="case-block">
-              <h4>6. Challenges &amp; Future Improvements</h4>
+              <h4>Development Process &amp; AI Transparency</h4>
               <p>
-                <strong>Challenges:</strong> Ensuring consistent session handling across protected routes and validating user inputs on the BMI/TDEE calculators to prevent invalid submissions.
+                I built the project using Python, Flask, SQLite, HTML, CSS, and JavaScript. I used AI-assisted coding tools during development and reviewed and tested the generated code rather than claiming every line was written manually from scratch.
               </p>
+            </div>
+
+            <div class="case-block">
+              <h4>Implementation Choices &amp; Challenges</h4>
               <p>
-                <strong>Planned Improvements:</strong> Expanding the local food database with more regional South Asian dishes, adding visual weekly nutrition charts, and refining password hashing and form validation security.
+                Choosing Flask with SQLite kept the backend and database lightweight and straightforward for local development and testing. Key challenges involved connecting user sessions, food history, and calculator workflows reliably and verifying responsive behavior across screen sizes.
+              </p>
+            </div>
+
+            <div class="case-block">
+              <h4>Outcome &amp; Improvements</h4>
+              <p>
+                The project resulted in a working full-stack web application published on GitHub. Future improvements include expanding food entries, refining input validation, and improving overall UI polish and error handling.
               </p>
             </div>
           </div>
@@ -430,157 +358,146 @@
       </div>
     </section>
 
-    <!-- Section 8 & 9: Courses/Training & Achievements -->
-    <section id="training" class="section">
+    <!-- Section 08: Experience / Training -->
+    <section id="experience" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">07 // Continuous Growth</span>
-          <h2 class="section-title">Courses, Training &amp; Achievements</h2>
+          <span class="section-tag">08 // Experience &amp; Training</span>
+          <h2 class="section-title">Internship Experience &amp; Training</h2>
         </div>
 
+        <article class="card reveal">
+          <div class="card-top-row">
+            <div>
+              <h3 class="card-title">Web Development Intern — Technify, Hyderabad</h3>
+              <p class="institution">Technify, Hyderabad</p>
+            </div>
+            <span class="badge badge-cyan">June 2026 – July 2026</span>
+          </div>
+          <ul class="bullet-list">
+            <li>Completed two months of practical internship experience (June 2026 – July 2026).</li>
+            <li>Worked on two salon website projects.</li>
+            <li>Practised front-end and full-stack web development.</li>
+            <li>Used AI-assisted coding tools during development and reviewed and tested generated code.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 09 & Section 10: Certifications/Courses & Achievements/Awards -->
+    <section id="credentials" class="section section-alt">
+      <div class="container">
         <div class="two-col-grid">
+          <!-- Section 09 -->
           <article class="card reveal">
-            <h3 class="card-title">Courses &amp; Technical Training</h3>
+            <span class="section-tag">09 // Certifications &amp; Courses</span>
+            <h2 class="card-title">Courses &amp; Training</h2>
             <ul class="bullet-list">
-              <li>
-                <strong>BS Information Technology Core Curriculum</strong> — University of Sindh, Jamshoro (Web Engineering, Database Systems, Object-Oriented Programming in Java &amp; C++, Cloud Computing).
-              </li>
-              <li>
-                <strong>Practical Web Development Training</strong> — Hands-on front-end and full-stack practice during internship at Technify, Hyderabad (2026).
-              </li>
-              <li>
-                <strong>Self-Directed Full-Stack &amp; 3D Web Practice</strong> — Building Flask/SQLite web applications and exploring Three.js browser graphics.
-              </li>
+              <li><strong>BS Information Technology Coursework:</strong> Ongoing studies at University of Sindh, Jamshoro (3rd Year / 6th Semester), including Cloud Computing.</li>
+              <li><strong>Web Development Internship Training:</strong> Two-month practical training at Technify, Hyderabad (June 2026 – July 2026).</li>
+              <li><strong>Self-Paced Learning:</strong> Practical work in Python, Flask, SQLite, HTML, CSS, JavaScript, Git/GitHub, and basic Three.js.</li>
             </ul>
           </article>
 
+          <!-- Section 10 -->
           <article class="card reveal">
-            <h3 class="card-title">Academic &amp; Project Milestones</h3>
+            <span class="section-tag">10 // Achievements &amp; Awards</span>
+            <h2 class="card-title">Academic &amp; Project Milestones</h2>
             <ul class="bullet-list">
-              <li>
-                <strong>Associate Degree in Arts (A.D. Arts)</strong> — Successfully graduated in 2026 from Government Degree College Matli (Second Class, 573/1000).
-              </li>
-              <li>
-                <strong>Full-Stack Application Deployment</strong> — Built, tested, and published the Smart NutriScan source repository on GitHub.
-              </li>
-              <li>
-                <strong>Industry Internship Completion</strong> — Completed a two-month web development internship at Technify, contributing to two salon website builds.
-              </li>
+              <li>Completed Associate Degree in Arts (A.D. Arts) in 2026 from Government Degree College Matli (Second Class, 573/1000).</li>
+              <li>Developed and published the Smart NutriScan repository on GitHub.</li>
+              <li>Completed a two-month web development internship at Technify, Hyderabad, working on two salon website projects.</li>
             </ul>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Section 10 & 11: Resume / Download CV & GitHub Profile -->
-    <section id="resume" class="section section-alt">
+    <!-- Section 11 & Section 12: Resume / CV & GitHub Profile -->
+    <section id="resume-github" class="section">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">08 // Documentation &amp; Code</span>
-          <h2 class="section-title">Resume &amp; GitHub Profile</h2>
+          <span class="section-tag">11 &amp; 12 // CV &amp; GitHub Profile</span>
+          <h2 class="section-title">Resume / CV &amp; GitHub Profile</h2>
         </div>
 
         <div class="two-col-grid">
+          <!-- Section 11 -->
           <article class="card cta-card reveal">
-            <div class="cta-icon" aria-hidden="true">📄</div>
-            <h3 class="card-title">Curriculum Vitae (PDF)</h3>
+            <h3 class="card-title">11. Resume / CV</h3>
             <p class="card-text">
-              Download a printable PDF copy of my complete academic record, technical skills, internship summary, and project details.
+              Download or view my current CV in PDF format from the hosting directory.
             </p>
             <div class="cta-actions">
-              <a href="./Majid_Ali_Halepoto_CV.pdf" download="Majid_Ali_Halepoto_CV.pdf" class="btn btn-primary">
-                Download CV (PDF)
-              </a>
-              <a href="./Majid_Ali_Halepoto_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                Open in Browser
-              </a>
+              <a href="./Majid_Ali_Halepoto_CV.pdf" download="Majid_Ali_Halepoto_CV.pdf" class="btn btn-primary">Download CV</a>
+              <a href="./Majid_Ali_Halepoto_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline">View CV PDF</a>
             </div>
-            <p class="file-hint">File: <code>Majid_Ali_Halepoto_CV.pdf</code></p>
+            <p class="file-hint">Path: <code>./Majid_Ali_Halepoto_CV.pdf</code></p>
           </article>
 
+          <!-- Section 12 -->
           <article class="card cta-card reveal">
-            <div class="cta-icon" aria-hidden="true">💻</div>
-            <h3 class="card-title">GitHub Repositories</h3>
+            <h3 class="card-title">12. GitHub Profile</h3>
             <p class="card-text">
-              Inspect my source code, commit history, and ongoing web and Python development repositories directly on GitHub.
+              Explore my public GitHub profile and repositories, including Smart NutriScan.
             </p>
             <div class="cta-actions">
-              <a href="https://github.com/unknown119-crpto" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
-                Visit GitHub Profile ↗
-              </a>
-              <a href="https://github.com/unknown119-crpto/Smart-NutriScan" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
-                Smart NutriScan Repo ↗
-              </a>
+              <a href="https://github.com/unknown119-crpto" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Profile ↗</a>
+              <a href="https://github.com/unknown119-crpto/Smart-NutriScan" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Smart NutriScan ↗</a>
             </div>
-            <p class="file-hint">Handle: <code>@unknown119-crpto</code></p>
+            <p class="file-hint">URL: <code>https://github.com/unknown119-crpto</code></p>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- Section 12: Contact Information -->
-    <section id="contact" class="section">
+    <!-- Section 13: Contact Section -->
+    <section id="contact" class="section section-alt">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag">09 // Get In Touch</span>
+          <span class="section-tag">13 // Contact</span>
           <h2 class="section-title">Contact Information</h2>
           <p class="section-subtitle">
-            Available for internship opportunities, academic project collaboration, and junior web development roles.
+            Feel free to reach out via email or the contact form below for academic discussions, internships, or web development inquiries.
           </p>
         </div>
 
         <div class="contact-grid">
           <div class="card contact-details reveal">
-            <h3 class="card-title">Direct Details</h3>
+            <h3 class="card-title">Direct Contact</h3>
             <div class="contact-item">
-              <span class="contact-label">Email Address</span>
+              <span class="contact-label">Name</span>
+              <p class="contact-value">Majid Ali Halepoto</p>
+            </div>
+            <div class="contact-item">
+              <span class="contact-label">Email</span>
               <div class="email-row">
                 <a href="mailto:amajidhp2@gmail.com" class="contact-value">amajidhp2@gmail.com</a>
-                <button type="button" id="copy-email-btn" class="btn btn-ghost btn-xs" aria-label="Copy email address">
-                  Copy
-                </button>
+                <button type="button" id="copy-email-btn" class="btn btn-ghost btn-xs">Copy</button>
               </div>
               <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
             </div>
-
             <div class="contact-item">
               <span class="contact-label">Location</span>
               <p class="contact-value">Hyderabad, Sindh, Pakistan</p>
-            </div>
-
-            <div class="contact-item">
-              <span class="contact-label">University</span>
-              <p class="contact-value">University of Sindh, Jamshoro (BS IT — 6th Semester)</p>
-            </div>
-
-            <div class="contact-item">
-              <span class="contact-label">GitHub</span>
-              <a href="https://github.com/unknown119-crpto" target="_blank" rel="noopener noreferrer" class="contact-value">
-                https://github.com/unknown119-crpto ↗
-              </a>
             </div>
           </div>
 
           <form class="card contact-form reveal" id="contact-form" novalidate>
             <h3 class="card-title">Send a Message</h3>
-            <p class="form-note">Compose an email directly via your default mail client.</p>
-
             <div class="form-group">
               <label for="sender-name">Your Name</label>
-              <input type="text" id="sender-name" name="name" placeholder="Enter your name" required />
+              <input type="text" id="sender-name" name="name" placeholder="Your name" required />
             </div>
-
             <div class="form-group">
               <label for="sender-email">Your Email</label>
               <input type="email" id="sender-email" name="email" placeholder="you@example.com" required />
             </div>
-
             <div class="form-group">
               <label for="sender-message">Message</label>
-              <textarea id="sender-message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Write your message..." required></textarea>
             </div>
-
-            <button type="submit" class="btn btn-primary btn-full">Open in Email Client</button>
+            <button type="submit" class="btn btn-primary btn-full">Send via Email Client</button>
             <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
           </form>
         </div>
@@ -588,17 +505,19 @@
     </section>
   </main>
 
-  <!-- Footer -->
+  <!-- Section 14 (Part B): Footer -->
   <footer class="site-footer">
     <div class="container footer-content">
-      <p class="footer-name"><strong>Majid Ali Halepoto</strong> — BS Information Technology (University of Sindh, Jamshoro)</p>
-      <div class="footer-links">
-        <a href="#top">Back to Top ↑</a>
-        <a href="https://github.com/unknown119-crpto" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <p class="footer-name"><strong>Majid Ali Halepoto</strong> — BS Information Technology, University of Sindh, Jamshoro</p>
+      <nav class="footer-links" aria-label="Footer Navigation">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
         <a href="./Majid_Ali_Halepoto_CV.pdf" download="Majid_Ali_Halepoto_CV.pdf">Download CV</a>
-        <a href="mailto:amajidhp2@gmail.com">Email</a>
-      </div>
-      <p class="footer-copy">&copy; <span id="current-year">2026</span> Majid Ali Halepoto. Built with HTML5, CSS3 &amp; JavaScript.</p>
+        <a href="https://github.com/unknown119-crpto" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:amajidhp2@gmail.com">amajidhp2@gmail.com</a>
+      </nav>
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Majid Ali Halepoto. All rights reserved.</p>
     </div>
   </footer>
 
